@@ -289,6 +289,17 @@
   .pub .chip:hover { background: var(--sun); border-color: var(--sun); color: var(--night); }
   .pub[hidden] { display: none; }
 
+  /* ---------- updates feed ---------- */
+  .feed { list-style: none; border-left: 2px solid var(--line); margin-left: 6px; }
+  .upd { position: relative; display: grid; grid-template-columns: 96px 1fr; gap: 6px 22px; padding: 0 0 26px 26px; }
+  .upd::before { content: ""; position: absolute; left: -8px; top: 6px; width: 14px; height: 14px; border-radius: 50%; background: #fff; border: 3px solid var(--sun); }
+  .upd:first-child::before { background: var(--sun); }
+  .upd time { font-family: var(--pixel); font-size: 1.15rem; color: var(--sun-ink); line-height: 1.4; }
+  .upd .tag { display: inline-block; font-size: .72rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; background: var(--ink); color: #fff; padding: 3px 9px; border-radius: 999px; margin-bottom: 6px; }
+  .upd h3 { font-size: 1.1rem; font-weight: 800; letter-spacing: -.01em; line-height: 1.35; }
+  .upd p { font-size: .95rem; color: var(--ink-3); margin-top: 4px; max-width: 680px; }
+  .upd a.more { display: inline-block; margin-top: 8px; font-size: .9rem; font-weight: 700; border-bottom: 2px solid var(--sun); }
+  @media (max-width: 600px) { .upd { grid-template-columns: 1fr; padding-left: 20px; } }
   /* ---------- github ---------- */
   .repos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
   .repo { border: 1px solid var(--line); border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 10px; transition: border-color .25s, transform .25s; min-height: 160px; }
@@ -393,6 +404,7 @@
     <ul class="nav-links" id="navLinks">
       <li><a href="#direction">Direction</a></li>
       <li><a href="#work">Work</a></li>
+      <li><a href="#updates">Updates</a></li>
       <li><a href="#research">Publications</a></li>
       <li><a href="#writing">Writing</a></li>
       <li><a href="#videos">Videos</a></li>
@@ -583,6 +595,48 @@
           <div><strong data-count="5" data-suffix="+">5+</strong><span>years teaching STEM</span></div>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- UPDATES FEED
+       To add an update: copy one <li class="upd"> block, paste it at the TOP of the list, and edit
+       the date, tag, title, text and link (e.g. the LinkedIn post URL). Keep about 4-6 items. -->
+  <section class="sec" id="updates" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div><span class="label">What's new</span><h2>Recent updates</h2></div>
+        <a class="btn btn-dark" href="https://www.linkedin.com/in/tasfia-noor-chowdhury/recent-activity/all/" target="_blank" rel="noopener">Follow on LinkedIn <span class="arr">↗</span></a>
+      </div>
+      <ol class="feed reveal">
+        <li class="upd">
+          <time datetime="2026-11">Nov 2026</time>
+          <div><span class="tag">Paper accepted</span>
+            <h3>Flood segmentation paper accepted at IEEE ICCIT 2026</h3>
+            <p>“Flood Area Segmentation in Aerial Imagery: A CNN-Transformer Hybrid with Global-Context Modulation and Boundary-Attention Refinement” was accepted as a poster, from 3,574 submissions.</p>
+            <a class="more" href="https://www.linkedin.com/in/tasfia-noor-chowdhury/recent-activity/all/" target="_blank" rel="noopener">Read on LinkedIn ↗</a></div>
+        </li>
+        <li class="upd">
+          <time datetime="2026-11">Nov 2026</time>
+          <div><span class="tag">New project</span>
+            <h3>Knee exoskeleton that predicts your next step</h3>
+            <p>Gait-mode prediction from wearable sensors (8.5% error on unseen people), closed-loop in MuJoCo: 3.3× lower knee-angle error than a fixed controller.</p>
+            <a class="more" href="projects/knee-exo/">See the project ↗</a></div>
+        </li>
+        <li class="upd">
+          <time datetime="2026-09">Sep 2026</time>
+          <div><span class="tag">Conference</span>
+            <h3>Two papers presented at IEEE RAAICON 2026</h3>
+            <p>Robot learning from demonstration: turning one hand-gesture demonstration into fifty robot skills in MuJoCo, and safe warehouse navigation learned from human driving, in Webots and ROS 2.</p>
+            <a class="more" href="#videos">Watch the talk →</a></div>
+        </li>
+        <li class="upd">
+          <time datetime="2026-03">Mar 2026</time>
+          <div><span class="tag">Newsletter</span>
+            <h3>Giving Robots a Sense of “Up”</h3>
+            <p>The latest robotics issue of Insight Unveiled, my weekly LinkedIn newsletter.</p>
+            <a class="more" href="https://www.linkedin.com/newsletters/insight-unveiled-7402220966640357376/" target="_blank" rel="noopener">Read the newsletter ↗</a></div>
+        </li>
+      </ol>
     </div>
   </section>
 
@@ -860,7 +914,7 @@
       </div>
       <div>
         <h6>Explore</h6>
-        <ul><li><a href="#work">Work</a></li><li><a href="#research">Publications</a></li><li><a href="#github">GitHub</a></li><li><a href="#about">About</a></li></ul>
+        <ul><li><a href="#work">Work</a></li><li><a href="#updates">Updates</a></li><li><a href="#research">Publications</a></li><li><a href="#github">GitHub</a></li><li><a href="#about">About</a></li></ul>
       </div>
       <div>
         <h6>Profiles</h6>
